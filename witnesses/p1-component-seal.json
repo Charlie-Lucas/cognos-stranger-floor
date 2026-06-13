@@ -1,0 +1,21 @@
+{
+  "kind": "component-seal-v1",
+  "_comment": "The cognition-axis (G) corner: the generic substrate's customization-forge content-addresses each UI primitive's sealed authority. This snapshot is byte-pinned to mind/research/candidates/surfaces/P1-decision-board.md @ anarchodex master 11fa203d (the 4 seal fields) + ADR-2026-06-04-p1-cognitive-component-forge. component_sha is gov-pinned canonical (json sort_keys + compact + ensure_ascii=False, sorted list values), NOT RFC-8785 — identical to _composition_sha; cross-language byte-confirmed against vscode src/broker/component-sha.mjs.",
+  "component": "P1",
+  "title": "P1 Decision Board",
+  "sealed_facts": {
+    "binds_affordances": ["IInputPort", "IRenderPort", "ISignaturePort"],
+    "component": "P1",
+    "delegates_cognition_to": ["IIntentPort"],
+    "gamma_ceiling": ["Display", "Read", "RelayVerified"]
+  },
+  "gamma_relay": ["Display", "EmitIntent", "Read", "RelayVerified"],
+  "cognitive_affordances": ["IIntentPort"],
+  "component_sha": "31860b8f69e6a438a650e5408f2f6fdc107c7207d86d7dbf050f1730112d369e",
+  "provenance": {
+    "anarchodex_commit": "11fa203d",
+    "keystone": "mind/constitution/invariants/I-WITNESS-CONFORMANCE.md (stable v1.0.0, f2bb674d)",
+    "adr": "mind/research/adrs/ADR-2026-06-04-p1-cognitive-component-forge.md",
+    "render_side_rederiver": "charlie/anarchodex-vscode-broker src/broker/component-sha.mjs (5acd0ca, CI-pinned, byte-identical)"
+  }
+}
